@@ -1,7 +1,7 @@
 # Environment and credentials
 .env
 .env.*
-!.env.example
+.env.example
 *.pem
 *.key
 
