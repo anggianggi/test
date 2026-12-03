@@ -1,0 +1,203 @@
+Inspect result written to file: /home/deb/oss/outputs/pecah-jadwal-2024-2025/06_mata_kuliah_PERLU_DILENGKAPI.xlsx.inspect.ndjson
+{
+  "teachingCount": 607,
+  "files": [
+    {
+      "file": "01_jurusan.xlsx",
+      "sheets": [
+        {
+          "sheet": "Data",
+          "count": 1,
+          "headers": [
+            "code",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "02_gedung.xlsx",
+      "sheets": [
+        {
+          "sheet": "Data",
+          "count": 7,
+          "headers": [
+            "code",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "03_program_studi.xlsx",
+      "sheets": [
+        {
+          "sheet": "Data",
+          "count": 17,
+          "headers": [
+            "department_code",
+            "code",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "04_dosen.xlsx",
+      "sheets": [
+        {
+          "sheet": "Data",
+          "count": 116,
+          "headers": [
+            "employee_number",
+            "full_name",
+            "email",
+            "max_weekly_sks"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "05_kelas.xlsx",
+      "sheets": [
+        {
+          "sheet": "Data",
+          "count": 66,
+          "headers": [
+            "program_code",
+            "code",
+            "cohort_year",
+            "semester_number",
+            "student_count"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "06_mata_kuliah_PERLU_DILENGKAPI.xlsx",
+      "sheets": [
+        {
+          "sheet": "Data",
+          "count": 338,
+          "headers": [
+            "code",
+            "name",
+            "theory_sks",
+            "practical_sks",
+            "course_type",
+            "sks_total_sumber",
+            "baris_sumber",
+            "tindakan",
+            "catatan_sks"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "07_ruang_PERLU_DILENGKAPI.xlsx",
+      "sheets": [
+        {
+          "sheet": "Data",
+          "count": 35,
+          "headers": [
+            "building_code",
+            "building_name",
+            "code",
+            "capacity",
+            "room_type",
+            "baris_sumber",
+            "catatan_sumber_1",
+            "catatan_sumber_2",
+            "tindakan"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "08_jadwal_dan_pemetaan_REFERENSI.xlsx",
+      "sheets": [
+        {
+          "sheet": "Jadwal",
+          "count": 607,
+          "headers": [
+            "baris_sumber",
+            "employee_number",
+            "dosen",
+            "program_code",
+            "prodi_sumber",
+            "class_code",
+            "course_code",
+            "mata_kuliah",
+            "sks_sumber",
+            "jpm_sumber",
+            "hari_sumber",
+            "day_of_week",
+            "start_slot",
+            "end_slot",
+            "durasi_dari_slot",
+            "ruang_sumber",
+            "academic_year",
+            "semester",
+            "perlu_diperiksa"
+          ]
+        },
+        {
+          "sheet": "Pemetaan prodi",
+          "count": 17,
+          "headers": [
+            "program_code",
+            "nama_sumber"
+          ]
+        },
+        {
+          "sheet": "Pemetaan dosen",
+          "count": 116,
+          "headers": [
+            "employee_number",
+            "nama_sumber"
+          ]
+        },
+        {
+          "sheet": "Ruang pada jadwal",
+          "count": 41,
+          "headers": [
+            "ruang_sumber",
+            "jumlah_baris",
+            "catatan"
+          ]
+        },
+        {
+          "sheet": "Sumber",
+          "count": 645,
+          "headers": [
+            "baris_excel",
+            "kolom_A",
+            "Pengajar",
+            "KELAS",
+            "KODE MK",
+            "MATA KULIAH",
+            "SKS",
+            "JPM",
+            "HARI",
+            "JAM KE mulai",
+            "pemisah",
+            "JAM KE akhir",
+            "jumlah_SKS",
+            "jumlah_JPM",
+            "Ruang",
+            "PROGRAM STUDI"
+          ]
+        },
+        {
+          "sheet": "Baris nonjadwal",
+          "count": 1,
+          "headers": [
+            "baris_sumber",
+            "isi",
+            "catatan"
+          ]
+        }
+      ]
+    }
+  ]
+}

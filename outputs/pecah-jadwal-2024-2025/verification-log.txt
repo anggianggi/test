@@ -1,0 +1,289 @@
+01_jurusan.xlsx set_default_font.py 0 Defaults already match
+ 
+01_jurusan.xlsx check_style.py 0 {
+  "workbook": "/home/deb/oss/outputs/pecah-jadwal-2024-2025/01_jurusan.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 0,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 1,
+    "cells": 4
+  },
+  "titleRanges": {},
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {},
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+ 
+01_jurusan.xlsx check_formulas.py 0 Formula checks passed (0 declared Active Selection ranges).
+ 
+VERIFIED 01_jurusan.xlsx
+02_gedung.xlsx set_default_font.py 0 Defaults already match
+ 
+02_gedung.xlsx check_style.py 0 {
+  "workbook": "/home/deb/oss/outputs/pecah-jadwal-2024-2025/02_gedung.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 0,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 1,
+    "cells": 16
+  },
+  "titleRanges": {},
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {},
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+ 
+02_gedung.xlsx check_formulas.py 0 Formula checks passed (0 declared Active Selection ranges).
+ 
+VERIFIED 02_gedung.xlsx
+03_program_studi.xlsx set_default_font.py 0 Defaults already match
+ 
+03_program_studi.xlsx check_style.py 0 {
+  "workbook": "/home/deb/oss/outputs/pecah-jadwal-2024-2025/03_program_studi.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 0,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 1,
+    "cells": 54
+  },
+  "titleRanges": {},
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {},
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+ 
+03_program_studi.xlsx check_formulas.py 0 Formula checks passed (0 declared Active Selection ranges).
+ 
+VERIFIED 03_program_studi.xlsx
+04_dosen.xlsx set_default_font.py 0 Defaults already match
+ 
+04_dosen.xlsx check_style.py 0 {
+  "workbook": "/home/deb/oss/outputs/pecah-jadwal-2024-2025/04_dosen.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 0,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 1,
+    "cells": 236
+  },
+  "titleRanges": {},
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {},
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+ 
+04_dosen.xlsx check_formulas.py 0 Formula checks passed (0 declared Active Selection ranges).
+ 
+VERIFIED 04_dosen.xlsx
+05_kelas.xlsx set_default_font.py 0 Defaults already match
+ 
+05_kelas.xlsx check_style.py 0 {
+  "workbook": "/home/deb/oss/outputs/pecah-jadwal-2024-2025/05_kelas.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 0,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 1,
+    "cells": 194
+  },
+  "titleRanges": {},
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {},
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+ 
+05_kelas.xlsx check_formulas.py 0 Formula checks passed (0 declared Active Selection ranges).
+ 
+VERIFIED 05_kelas.xlsx
+06_mata_kuliah_PERLU_DILENGKAPI.xlsx set_default_font.py 0 Updated defaults
+ 
+06_mata_kuliah_PERLU_DILENGKAPI.xlsx check_style.py 0 {
+  "workbook": "/home/deb/oss/outputs/pecah-jadwal-2024-2025/06_mata_kuliah_PERLU_DILENGKAPI.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 0,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 1,
+    "cells": 2034
+  },
+  "titleRanges": {},
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {},
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+ 
+06_mata_kuliah_PERLU_DILENGKAPI.xlsx check_formulas.py 0 Formula checks passed (0 declared Active Selection ranges).
+ 
+VERIFIED 06_mata_kuliah_PERLU_DILENGKAPI.xlsx
+07_ruang_PERLU_DILENGKAPI.xlsx set_default_font.py 0 Updated defaults
+ 
+07_ruang_PERLU_DILENGKAPI.xlsx check_style.py 0 {
+  "workbook": "/home/deb/oss/outputs/pecah-jadwal-2024-2025/07_ruang_PERLU_DILENGKAPI.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 0,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 1,
+    "cells": 191
+  },
+  "titleRanges": {},
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {},
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+ 
+07_ruang_PERLU_DILENGKAPI.xlsx check_formulas.py 0 Formula checks passed (0 declared Active Selection ranges).
+ 
+VERIFIED 07_ruang_PERLU_DILENGKAPI.xlsx
+08_jadwal_dan_pemetaan_REFERENSI.xlsx set_default_font.py 0 Updated defaults
+ 
+08_jadwal_dan_pemetaan_REFERENSI.xlsx check_style.py 0 {
+  "workbook": "/home/deb/oss/outputs/pecah-jadwal-2024-2025/08_jadwal_dan_pemetaan_REFERENSI.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 0,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 6,
+    "cells": 19401
+  },
+  "titleRanges": {},
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {},
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
+ 
+08_jadwal_dan_pemetaan_REFERENSI.xlsx check_formulas.py 0 Formula checks passed (0 declared Active Selection ranges).
+ 
+VERIFIED 08_jadwal_dan_pemetaan_REFERENSI.xlsx
+ALL CHECKS PASSED. ZIP created.

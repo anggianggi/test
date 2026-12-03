@@ -1,0 +1,8 @@
+{"kind":"workbook","id":"wb/em0ury","sheets":1,"tables":1}
+{"kind":"sheet","id":"ws/nztbln","name":"Data","index":0,"range":"A1:B2","address":"A1:B2","tables":1}
+{"kind":"table","sheet":"Data","address":"A1:B2","rows":2,"cols":2,"values":[["code","name"],["TM","Teknik Mesin"]]}
+{"kind":"region","sheet":"Data","address":"A1:B2","rows":2,"cols":2,"nonEmpty":4,"text":4,"maxTextLength":12,"preview":[["code","name"],["TM","Teknik Mesin"]],"previewAddress":"A1:B2","previewRows":2,"previewCols":2}
+{"kind":"computedStyle","sheet":"Data","for":"A1","style":{"fill":{"type":1,"color":{"type":1,"value":"F2F2F2"},"gradientStops":[],"pictureEffects":[]},"font":{"bold":true,"size":10,"name":"Helvetica Neue","color":"#233B50"},"border":{},"wrapText":false,"horizontalAlignment":"center","styleId":5}}
+{"kind":"computedStyle","sheet":"Data","for":"B1","style":{"fill":{"type":1,"color":{"type":1,"value":"F2F2F2"},"gradientStops":[],"pictureEffects":[]},"font":{"bold":true,"size":10,"name":"Helvetica Neue","color":"#233B50"},"border":{},"wrapText":false,"horizontalAlignment":"center","styleId":5}}
+{"kind":"computedStyle","sheet":"Data","for":"A2","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":10,"name":"Helvetica Neue","color":"#233B50"},"border":{},"wrapText":false,"horizontalAlignment":"general","styleId":2}}
+{"kind":"computedStyle","sheet":"Data","for":"B2","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":10,"name":"Helvetica Neue","color":"#233B50"},"border":{},"wrapText":false,"horizontalAlignment":"general","styleId":2}}

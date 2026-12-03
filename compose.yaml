@@ -1,0 +1,58 @@
+services:
+  db:
+    image: docker.io/library/postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: oss
+      POSTGRES_USER: oss_app
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U oss_app -d oss"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks: [oss_internal]
+    ports:
+      - "127.0.0.1:5432:5432"
+  api:
+    build: 
+      context: ./backend
+      dockerfile: Containerfile
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: postgresql://oss_app:${DB_PASSWORD}@db:5432/oss
+      PORT: 3000
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+    depends_on:
+      db: {condition: service_healthy}
+    networks: [oss_internal, oss_edge]
+  scheduler:
+    build:
+      context: ./scheduler
+      dockerfile: Containerfile
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://oss_app:${DB_PASSWORD}@db:5432/oss
+    depends_on:
+      db: {condition: service_healthy}
+    networks: [oss_internal]
+  web:
+    build: 
+       context: ./frontend
+       dockerfile: Containerfile
+    restart: unless-stopped
+    ports: ["8080:80"]
+    depends_on: [api]
+    networks: [oss_edge]
+volumes:
+  postgres_data:
+networks:
+  oss_internal:
+    internal: true
+  oss_edge: {}

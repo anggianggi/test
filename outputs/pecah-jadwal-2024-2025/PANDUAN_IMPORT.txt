@@ -1,0 +1,89 @@
+HASIL PEMECAHAN JADWAL DOSEN GANJIL 2024/2025
+
+Sumber: JADWAL DOSEN GANJIL 2024 2025.xlsx, Sheet1.
+Baris 2–609 memuat 607 baris pengajaran dan satu nama dosen tanpa pengajaran.
+Baris 611–647 berisi keterangan ruang, catatan, dan tanda tangan; bagian ini
+tidak dimasukkan sebagai dosen, mata kuliah, atau kelas.
+File sumber tidak diubah. Database aplikasi belum diisi oleh proses ini.
+
+URUTAN IMPOR MELALUI MENU IMPORT EXCEL
+1. 01_jurusan.xlsx -> jenis data Jurusan (1 baris).
+2. 02_gedung.xlsx -> jenis data Gedung (7 baris).
+3. 03_program_studi.xlsx -> jenis data Program Studi (17 baris).
+4. 04_dosen.xlsx -> jenis data Dosen (116 baris).
+5. 05_kelas.xlsx -> jenis data Kelas (66 pasangan prodi/kelas).
+Pilih satu file sesuai jenis datanya. Header selalu di baris pertama,
+tanpa judul tambahan, agar sesuai pembaca Excel aplikasi.
+
+KODE DAN DATA YANG PERLU DIKETAHUI SEBELUM IMPOR
+- Jurusan TM / Teknik Mesin disimpulkan dari konteks isi sumber. Bila sudah
+  ada kode jurusan resmi, ganti code pada file 01 dan department_code di file 03.
+- IMP-P01 sampai IMP-P17 adalah kode kelompok prodi sementara. Nama sumber
+  dipertahankan, termasuk kelompok konsentrasi, lokasi, dan kelas kerja sama.
+  Kelompok ini belum tentu 17 program studi resmi. Sesuaikan dengan master
+  prodi institusi dan ubah program_code pada file kelas secara bersamaan.
+- IMP-Gxx adalah kode gedung sementara dari tujuh nama gedung pada keterangan.
+  Catatan '>> 40 kursi/meja' dipisah dari nama gedung, bukan dianggap namanya.
+- IMP2425-xxx adalah ID impor sementara untuk dosen, BUKAN NIP. Nama lengkap
+  dibersihkan dari spasi berulang. Nama berbeda tidak digabung secara perkiraan.
+  Cocokkan dengan NIP/ID dosen yang sudah ada agar tidak menciptakan duplikasi.
+  Setelah mengganti ID, sesuaikan juga referensi pengampunya.
+- Angka jumlah SKS dosen pada sumber adalah beban saat itu, bukan batas SKS.
+  Karena itu max_weekly_sks dikosongkan. Email juga tidak tersedia.
+- Kode kelas diseragamkan menjadi huruf besar, sehingga En-1A dan EN-1A sama.
+  Semester hanya diambil dari pola kelas reguler seperti Mpro-5A. Nomor EVE-19
+  atau EVE-20 tidak dianggap semester. Tahun angkatan tidak ditebak.
+- Jumlah mahasiswa tidak tersedia. student_count kosong akan dibaca aplikasi
+  sebagai 0. Lengkapi jumlah sebenarnya sebelum validasi kapasitas jadwal.
+
+FILE MATA KULIAH: LENGKAPI DAHULU
+06_mata_kuliah_PERLU_DILENGKAPI.xlsx memuat 338 kombinasi kode/nama/SKS,
+bukan 338 kode mata kuliah unik yang sudah disahkan.
+1. Periksa kolom tindakan dan baris_sumber untuk kode kosong atau kode yang
+   dipakai beberapa nama/nilai SKS. Jangan langsung mengunggah seluruh file:
+   aplikasi memakai kode sebagai kunci dan baris berikutnya menimpa baris lama.
+2. Tentukan kode resmi per mata kuliah. Nama yang tampak serupa tidak otomatis
+   digabung karena bisa mewakili mata kuliah atau komponen berbeda.
+3. Isi theory_sks, practical_sks, dan course_type (THEORY/LAB/COMBINED).
+   Sumber hanya memuat SKS total, bukan pemisahan teori dan praktik. Nilai total
+   asli dipertahankan di sks_total_sumber agar tidak perlu ditebak.
+4. Database saat ini menyimpan theory_sks dan practical_sks sebagai smallint.
+   Nilai seperti 0.6, 0.7, 1.3, dan 1.4 tidak boleh dibulatkan diam-diam.
+   Konfirmasikan apakah ini porsi beban dosen atau SKS mata kuliah. Porsi beban
+   dapat dicatat di required_sks pengampu; SKS master perlu data kurikulum resmi
+   atau perubahan skema yang mendukung desimal.
+5. Setelah diselesaikan, simpan satu sheet dengan header lima kolom pertama
+   (code, name, theory_sks, practical_sks, course_type), lalu impor Mata Kuliah.
+
+FILE RUANG: LENGKAPI DAHULU
+07_ruang_PERLU_DILENGKAPI.xlsx berisi 35 identitas ruang unik dari keterangan.
+Isi kapasitas aktual positif dan room_type (THEORY/LAB/COMBINED), lalu periksa
+kode ruang yang memiliki alias berbeda pada jadwal. Jangan menganggap 'Hybrid'
+sebagai ruang fisik. Keterangan '30 kursi/meja' dan '>> 40 kursi/meja' belum
+dianggap kapasitas pasti karena juga ada catatan belum ada kursi/meja.
+Nama ruang yang hanya ada pada jadwal tersedia di sheet 'Ruang pada jadwal'
+pada file referensi. Tambahkan ke master setelah gedung dan kapasitas diketahui.
+Sesudah lengkap, simpan lima kolom pertama dalam satu sheet dan impor Ruang Kuliah.
+
+REFERENSI PENGAMPU DAN JADWAL
+08_jadwal_dan_pemetaan_REFERENSI.xlsx mempertahankan seluruh 607 pengajaran,
+nama dosen, prodi, mata kuliah, SKS, JPM, hari, rentang slot, dan ruang asal.
+Sheet Sumber menyalin nilai seluruh baris sumber tidak kosong beserta nomor
+barisnya, termasuk jumlah SKS/JPM dosen dan keterangan ruang.
+Satu baris tanpa prodi tidak ditebak. Nama dosen tanpa pengajaran dipisahkan.
+Hari Blok/CW tidak diubah menjadi hari mingguan. JPM tidak dipaksa sama dengan
+rentang slot; perbedaannya ditandai pada perlu_diperiksa.
+
+Menu Import Excel saat ini HANYA mendukung master gedung, jurusan, prodi,
+dosen, mata kuliah, kelas, ruang, dan kurikulum. File referensi pengampu/jadwal
+tidak dapat diunggah ke jenis data master. Setelah master lengkap, gunakan
+menu Pengampu dan Jadwal Kuliah dengan referensi ini, atau tambahkan dukungan
+impor pengampu/jadwal pada aplikasi.
+Buat periode 2024/2025 GANJIL. Slot sumber berupa nomor jam ke, bukan jam
+mulai/selesai aktual. Timeslot memerlukan tabel jam resmi institusi; jam
+08:00 dan durasi jam tertentu tidak diasumsikan oleh proses pemecahan ini.
+
+PENGECEKAN
+Hasil diperiksa dengan membaca ulang XLSX, mencocokkan header dengan template
+aplikasi, jumlah baris, keunikan kunci, referensi prodi/kelas/dosen, dan SKS/JPM
+dengan sumber. Pemeriksaan ini tidak menulis atau menghapus data pada database.
